@@ -121,7 +121,8 @@ UI copy that presents local scores as buy/sell authority.
   backup nudge. Solo use only — no SaaS / multi-tenant.
 - **v6.3**: facts_only — purge local score/signal/scan algorithms.
 - **v6.2**: daily "one thing", cold start, day cache, quick holdings paste.
-- **v6.1**: AI-only decision constitution (no local fallback brain).
+- **v6.1**: AI-only research-scenario generation (no local fallback brain;
+  the user remains the decision-maker).
 
 ## Accessibility & Inclusion
 
