@@ -1,0 +1,13 @@
+# Verified runtime dependencies and compatibility constraints for Python 3.10-3.12.
+numpy==2.0.2
+pandas==2.3.3
+streamlit==1.50.0
+efinance==0.5.8
+akshare==1.18.64
+requests==2.32.5
+urllib3==1.26.20
+matplotlib==3.9.4
+plotly==6.8.0
+jinja2==3.1.6
+openpyxl==3.1.5
+schedule==1.2.2

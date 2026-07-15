@@ -1,0 +1,13 @@
+{
+  "provider": "local",
+  "remote_enabled": false,
+  "openai_api_key": "",
+  "openai_model": "gpt-5.5",
+  "deepseek_api_key": "",
+  "deepseek_model": "deepseek-v4-flash",
+  "mimo_api_key": "",
+  "mimo_model": "mimo-v2.5-pro",
+  "custom_base_url": "",
+  "custom_api_key": "",
+  "custom_model": ""
+}

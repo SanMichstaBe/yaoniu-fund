@@ -1,0 +1,66 @@
+# Runtime secrets and local user data
+data/
+ai_config.json
+email_config.json
+portfolio.json
+pending_orders.json
+notifications.json
+analysis_history.json
+valuation_history.json
+alert_rules.json
+ai_decision_plans.json
+decision_action_history.json
+review_workflow_history.json
+portfolio_snapshot_history.json
+news_attribution_cache.json
+news_fetch_status.json
+risk_budget.json
+fund_flow_cache.json
+ui_prefs.json
+review_question_resolved.json
+email_send_state.json
+
+# Backups and corrupt JSON snapshots produced by local storage helpers
+*.bak
+*.backup.json
+*.corrupt-*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tmp/
+.venv/
+.venv*/
+venv/
+env/
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Local logs and generated release bundles
+*.log
+logs/
+要牛基金-发布版-*/
+要牛基金-发布版-*.zip
+
+# Agent planning/test workspace artifacts
+.agents/
+.codex/
+.omc/
+docs/superpowers/
+sell_discipline.json
+fund_flow_indiv_*.json
+earnings_*.json
+local_backups/
