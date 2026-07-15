@@ -6,10 +6,9 @@ product
 
 ## Users
 
-Individual fund investors who use a local Streamlit workstation with a
-mandatory remote AI decision brain. They hold a small set of OTC funds, want a
-clear daily action list, and accept that the product does not work as an
-investment advisor without a configured remote model.
+Individuals who use a local Streamlit workstation for personal fund research,
+record keeping, and review. The product is not an investment adviser, broker,
+fund distributor, or managed service.
 
 ## Product Purpose
 
@@ -17,8 +16,9 @@ Turn noisy fund and market data into a personal decision loop:
 
 1. Local code collects a pure **fact pack** (holdings, NAV, market numbers,
    objective metrics, watchlist candidates, data freshness).
-2. Remote AI alone decides hold / sell / take-profit / DCA / buy / watch.
-3. The user previews impact, records handling, and may write execution back to
+2. Remote AI generates non-authoritative research scenarios such as hold,
+   sell, take-profit, DCA, buy, or watch for the user to verify independently.
+3. The user independently decides, previews impact, records handling, and may write execution back to
    local holdings for bookkeeping.
 4. Later review checks whether decisions aged well.
 
@@ -29,8 +29,9 @@ local "rule brain" competing with the AI.
 
 ## Decision Constitution
 
-- **AI is the only investment judge.** Buy, sell, add, DCA, and hold conclusions
-  come only from remote AI structured output.
+- **AI is not the investment decision-maker.** Buy, sell, add, DCA, and hold
+  labels are model-generated research scenarios. They are not instructions,
+  guarantees, or regulated advice; the user remains the sole decision-maker.
 - **Local modules supply facts and arithmetic only.** No recommendation labels
   such as "可以加仓" or "建议止损" as product decisions. Local composite scores,
   tech-signal labels, entry scores, multi-signal bands, and scan ranks are
@@ -40,6 +41,8 @@ local "rule brain" competing with the AI.
   actions from rules.
 - **User confirms execution.** The product never places real broker or Alipay
   orders. Optional local portfolio write-back is bookkeeping only.
+- **No financial service.** The product does not custody funds, connect to
+  trading accounts, sell financial products, manage assets, or promise returns.
 - **Scheduled DCA is reminder-only and AI-independent.** Each scheduled date has
   a stable event identity. Opening a page never mutates cost or shares. A DCA
   ledger row is written only after the user verifies the actual date, amount,
@@ -74,7 +77,8 @@ UI copy that presents local scores as buy/sell authority.
   of metrics.
 - Ledger arithmetic (weights, rebalance math, discipline line distances, NAV
   stats) may appear folded. Local score engines are off on the main path.
-  When any residual local material disagrees with AI, AI wins.
+  Neither local material nor AI output is authoritative; disagreements must be
+  resolved by the user using verified source data and independent judgment.
 - Make data trust explicit: cached, missing, or degraded sources appear near the
   decision, not buried in settings.
 - Preview execution impact before commitment; default write-back on "executed"
